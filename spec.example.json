@@ -1,0 +1,11 @@
+{
+  "master_deck": "master-deck/master-deck.pptx",
+  "slides": [
+    {
+      "template_slide_number": 1,
+      "replacements": {
+        "Original title": "New title"
+      }
+    }
+  ]
+}
